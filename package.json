@@ -1,25 +1,25 @@
 {
-  "name": "ncs-s3",
+  "name": "test1",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev":"nodemon index.js"
+    "dev": "nodemon index.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/KTH0920/Ncs-S3.git"
+    "url": "https://github.com/CHODANIEL/test1"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/KTH0920/Ncs-S3/issues"
+    "url": "https://github.com/CHODANIEL/test1"
   },
-  "homepage": "https://github.com/KTH0920/Ncs-S3#readme",
+  "homepage": "https://github.com/CHODANIEL/test1",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.895.0",
+    "@aws-sdk/client-s3": "^3.896.0",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
     "multer": "^2.0.2",
